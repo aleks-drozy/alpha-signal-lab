@@ -1,5 +1,7 @@
 # alpha-signal-lab
 
+**How it was built:** Designed and directed by Aleksandrs Drozdovs, built with Claude Code. Tests decide when it is done.
+
 Does gradient boosting on standard price/volume features add predictive
 power over plain momentum, under leakage-proof evaluation?
 
